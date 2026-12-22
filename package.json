@@ -1,7 +1,7 @@
 {
   "name": "gql-gateway",
   "version": "1.0.0",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "main": "index.ts",
   "scripts": {
     "start": "tsc && node -e \"require('./dist/src/index.js').run()\"",
